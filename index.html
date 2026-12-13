@@ -1,303 +1,111 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Discover handcrafted coffee, delicious pastries and unforgettable moments at Brew Haven Café.">
-    <meta name="theme-color" content="#17130f">
-
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
-
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Brew Haven Café | Coffee, Crafted with Love">
-    <meta property="og:description" content="Handcrafted coffee, fresh pastries and a table waiting for you.">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200&q=80">
-    <meta name="twitter:card" content="summary_large_image">
-
-    <title>Brew Haven Café | Coffee, Crafted with Love</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brew Haven Café | Specialty Coffee</title>
+<meta name="description" content="Brew Haven Café: specialty coffee, full menu and WhatsApp ordering. مقهى قهوة مختصة مع طلب عبر واتساب.">
+<meta property="og:title" content="Brew Haven Café"><meta property="og:description" content="Specialty coffee, full menu and WhatsApp ordering.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200&q=80">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Brew Haven Café","servesCuisine":"Coffee","priceRange":"$$","openingHours":"Mo-Fr 07:00-20:00","address":{"@type":"PostalAddress","streetAddress":"123 Coffee Street","addressLocality":"Riyadh"}}</script>
 </head>
-
 <body>
-
-<header class="header">
-    <nav class="navbar container">
-
-        <a href="#home" class="logo">
-            BREW HAVEN<span>.</span>
-            <small>COFFEE & COMPANY</small>
-        </a>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#story">Our Story</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#visit">Visit Us</a></li>
-            <li><a href="#visit" class="nav-button">Find a Table</a></li>
-        </ul>
-
-    </nav>
-</header>
-
-<main>
-
-    <!-- HERO -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-overlay"></div>
-
-        <div class="hero-content container">
-
-            <p class="eyebrow">A LITTLE MOMENT OF BLISS</p>
-
-            <h1>
-                Coffee is our
-                <span>love language.</span>
-            </h1>
-
-            <p class="hero-description">
-                Crafted with passion, served with warmth.
-                Discover your new favorite coffee experience.
-            </p>
-
-            <div class="hero-actions">
-                <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
-                <a href="#story" class="btn btn-outline">Our Story</a>
-            </div>
-
-        </div>
-
-        <div class="hero-bottom">
-            <span>EST. 2020</span>
-            <span>MADE WITH PASSION · SERVED WITH LOVE</span>
-        </div>
-
-    </section>
-
-    <!-- STORY -->
-
-    <section class="story section-padding" id="story">
-
-        <div class="container story-grid">
-
-            <div class="story-image">
-                <img
-                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000&q=85"
-                    alt="Freshly brewed specialty coffee"
-                    loading="lazy"
-                >
-                <div class="image-caption">GOOD COFFEE. GOOD COMPANY.</div>
-            </div>
-
-            <div class="story-content">
-
-                <p class="eyebrow">OUR PHILOSOPHY</p>
-
-                <h2>
-                    More than coffee.
-                    <span>A feeling.</span>
-                </h2>
-
-                <p>
-                    At Brew Haven, we believe the best moments
-                    happen over a great cup of coffee.
-                </p>
-
-                <p>
-                    From carefully selected beans to every
-                    handcrafted cup, we put love and attention
-                    into everything we serve.
-                </p>
-
-                <a href="#menu" class="text-link">
-                    Discover our menu →
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- MENU -->
-
-    <section class="menu-section section-padding" id="menu">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">MADE TO MAKE YOU SMILE</p>
-                <h2>Our Favorites</h2>
-                <p>A little something for every coffee lover.</p>
-            </div>
-
-            <div class="menu-grid">
-
-                <article class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700&q=85" alt="Creamy latte" loading="lazy">
-                    <div class="menu-info">
-                        <div>
-                            <h3>Vanilla Latte</h3>
-                            <p>Espresso, steamed milk & vanilla.</p>
-                        </div>
-                        <strong>$5.50</strong>
-                    </div>
-                </article>
-
-                <article class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=700&q=85" alt="Iced coffee" loading="lazy">
-                    <div class="menu-info">
-                        <div>
-                            <h3>Iced Americano</h3>
-                            <p>Bold espresso served over ice.</p>
-                        </div>
-                        <strong>$4.00</strong>
-                    </div>
-                </article>
-
-                <article class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&q=85" alt="Fresh coffee" loading="lazy">
-                    <div class="menu-info">
-                        <div>
-                            <h3>Classic Cappuccino</h3>
-                            <p>Rich espresso with silky foam.</p>
-                        </div>
-                        <strong>$4.75</strong>
-                    </div>
-                </article>
-
-                <article class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=700&q=85" alt="Fresh pastry" loading="lazy">
-                    <div class="menu-info">
-                        <div>
-                            <h3>Fresh Pastry</h3>
-                            <p>Freshly baked morning favorite.</p>
-                        </div>
-                        <strong>$3.50</strong>
-                    </div>
-                </article>
-
-            </div>
-
-            <div class="menu-footer">
-                <p>Good things take time. Great coffee takes passion.</p>
-                <a href="#visit" class="btn btn-primary" data-whatsapp="order">Order Ahead on WhatsApp</a>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- GALLERY -->
-
-    <section class="gallery section-padding" id="gallery">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">A GLIMPSE INTO OUR WORLD</p>
-                <h2>Moments at Brew Haven</h2>
-            </div>
-
-            <div class="gallery-grid">
-
-                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&q=85" alt="Coffee shop interior" loading="lazy">
-
-                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85" alt="Coffee preparation" loading="lazy">
-
-                <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=900&q=85" alt="Coffee beans and brewing" loading="lazy">
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- VISIT -->
-
-    <section class="visit section-padding" id="visit">
-
-        <div class="container visit-grid">
-
-            <div>
-                <p class="eyebrow">WE'D LOVE TO SEE YOU</p>
-
-                <h2>Your table is
-                    <span>waiting.</span>
-                </h2>
-
-                <p class="visit-description">
-                    Take a break, enjoy a cup and make yourself
-                    at home. Your next favorite coffee is waiting.
-                </p>
-
-                <a href="#visit" class="btn btn-primary" data-whatsapp="reserve">
-                    Reserve on WhatsApp
-                </a>
-            </div>
-
-            <div class="visit-details">
-
-                <div>
-                    <h3>LOCATION</h3>
-                    <p><a href="#visit" id="mapLink">123 Coffee Street<br>New York, NY 10001</a></p>
-                </div>
-
-                <div>
-                    <h3>OPENING HOURS</h3>
-                    <p>Monday – Friday: 7 AM – 8 PM<br>
-                       Saturday – Sunday: 8 AM – 9 PM</p>
-                </div>
-
-                <div>
-                    <h3>GET IN TOUCH</h3>
-                    <p><a href="#visit" id="phoneLink">YOUR_PHONE_NUMBER</a></p>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-</main>
-
-<!-- FOOTER -->
-
-<footer class="footer">
-
-    <div class="container footer-content">
-
-        <a href="#home" class="logo">
-            BREW HAVEN<span>.</span>
-            <small>COFFEE & COMPANY</small>
-        </a>
-
-        <p>© 2026 Brew Haven Café. All rights reserved.</p>
-
-        <a href="#home" class="back-top">Back to top ↑</a>
-
-    </div>
-
-</footer>
-
-<script src="script.js"></script>
-
+<header class="topbar"><div class="wrap nav">
+<a class="logo" href="#">Brew <span>Haven</span></a>
+<nav class="links">
+<a href="#menu" data-i18n="navMenu"></a><a href="#story" data-i18n="navStory"></a>
+<a href="#reviews" data-i18n="navReviews"></a><a href="#visit" data-i18n="navVisit"></a>
+</nav>
+<div class="actions">
+<button class="lang" id="langToggle" aria-label="Switch language">العربية</button>
+<a class="btn small" data-whatsapp-link target="_blank" rel="noopener" data-i18n="orderWa"></a>
+</div>
+</div></header>
+
+<section class="hero" style="padding:0"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow" data-i18n="eyebrow"></div>
+<h1 data-i18n="h1"></h1>
+<p class="lead" data-i18n="lead"></p>
+<div class="hero-cta">
+<a class="btn gold" href="#menu" data-i18n="discover"></a>
+<a class="btn ghost" data-whatsapp-link target="_blank" rel="noopener" data-i18n="orderWa"></a>
+</div>
+<div class="badges">
+<span class="badge" data-i18n="badge1"></span><span class="badge" data-i18n="badge2"></span><span class="badge" data-i18n="badge3"></span>
+</div>
+</div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000&q=85" alt="Brew Haven coffee"></div>
+</div></section>
+
+<section id="story"><div class="wrap story">
+<img loading="lazy" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&q=80" alt="Café interior">
+<div>
+<div class="eyebrow" data-i18n="storyEyebrow"></div>
+<h2 data-i18n="storyH"></h2>
+<p class="lead" data-i18n="storyP"></p>
+<div class="stats">
+<div class="stat"><b>2020</b><span data-i18n="stat1"></span></div>
+<div class="stat"><b>40+</b><span data-i18n="stat2"></span></div>
+<div class="stat"><b>4.9</b><span data-i18n="stat3"></span></div>
+</div>
+</div>
+</div></section>
+
+<section class="menu-sec" id="menu"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow" data-i18n="menuEyebrow"></div>
+<h2 data-i18n="menuH"></h2>
+<p data-i18n="menuP"></p>
+</div>
+<div class="tabs">
+<button class="tab active" data-cat="all" data-i18n="tabAll"></button>
+<button class="tab" data-cat="hot" data-i18n="tabHot"></button>
+<button class="tab" data-cat="cold" data-i18n="tabCold"></button>
+<button class="tab" data-cat="food" data-i18n="tabFood"></button>
+</div>
+<div class="grid" id="menuGrid"></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-i18n="galEyebrow"></div><h2 data-i18n="galH"></h2></div>
+<div class="gallery">
+<img loading="lazy" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800&q=80" alt="Interior">
+<img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Coffee preparation">
+<img loading="lazy" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80" alt="Coffee beans">
+</div>
+</div></section>
+
+<section id="reviews" style="padding-top:0"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-i18n="revEyebrow"></div><h2 data-i18n="revH"></h2></div>
+<div class="reviews" id="reviewsGrid"></div>
+<p class="note" data-i18n="revNote"></p>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-i18n="visitEyebrow"></div><h2 data-i18n="visitH"></h2></div>
+<div class="visit">
+<div class="info">
+<h3 data-i18n="hours"></h3><p data-i18n="hoursVal"></p>
+<h3 data-i18n="address"></h3><p id="addressText"></p>
+<a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=coffee+shop" target="_blank" rel="noopener" data-i18n="directions"></a>
+</div>
+<iframe class="map" title="Map" loading="lazy" src="https://www.google.com/maps?q=coffee%20shop&output=embed"></iframe>
+</div>
+</div></section>
+
+<footer><div class="wrap" data-i18n="foot"></div></footer>
+
+<button class="cart-btn" id="openCart">🛒 <span data-i18n="cart"></span><span class="cart-count" id="cartCount">0</span></button>
+<div class="drawer" id="cartDrawer" role="dialog"><div class="scrim"></div>
+<div class="panel">
+<div class="panel-head"><h3 data-i18n="cart"></h3><button class="close" id="closeCart" aria-label="Close">✕</button></div>
+<div id="cartItems"></div>
+<div class="total"><span data-i18n="total"></span><span id="cartTotal">$0.00</span></div>
+<button class="btn gold" id="sendOrder" style="width:100%" data-i18n="send"></button>
+</div></div>
+
+<script src="app.js"></script>
 </body>
 </html>
